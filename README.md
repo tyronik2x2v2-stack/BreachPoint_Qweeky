@@ -71,8 +71,8 @@
 
 | Устройство | Файл | Как поставить |
 |---|---|---|
-| 🤖 Android | `BreachPoint-X.Y.Z.apk` | открыть на телефоне → разрешить установку → «Установить» |
-| 🍏 iPhone / iPad | `BreachPoint-unsigned-X.Y.Z.ipa` | подписать своим Apple ID (Sideloadly / AltStore / Xcode) |
+| 🤖 Android | `Zakat-X.Y.Z.apk` | открыть на телефоне → разрешить установку → «Установить» |
+| 🍏 iPhone / iPad | `Zakat-unsigned-X.Y.Z.ipa` | подписать своим Apple ID (Sideloadly / AltStore / Xcode) |
 | 💻 Windows (ПК) | `BreachPoint-PC-X.Y.Z.exe` / `BreachPoint-PC-X.Y.Z.zip` | запусти exe → «Подробнее» → «Выполнить в любом случае»; zip — распаковать и запустить |
 | 🌐 Браузер | — | `node server.js` и открыть `http://<IP>:3000` |
 
