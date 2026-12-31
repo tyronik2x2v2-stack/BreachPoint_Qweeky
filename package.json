@@ -1,7 +1,7 @@
 {
   "name": "rob-run-mobile",
-  "version": "7.1.0",
-  "description": "Breach Point — тактический шутер 5×5 для телефонов (Android + iPhone): онлайн, боты, автообновление",
+  "version": "1.0.0",
+  "description": "Закат: 5 на 5 — тактический шутер 5×5 с ботами, закупкой и бомбой (браузер, телефон)",
   "main": "desktop/main.js",
   "scripts": {
     "capacitor:sync:after": "node scripts/ios-motion.js",

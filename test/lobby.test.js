@@ -22,10 +22,10 @@ test('offline cache lists every page script and stylesheet, and every listed fil
   const refs = [...html.matchAll(/(?:src|href)="([^"#:]+)"/g)].map(m => m[1]);
   for (const ref of refs) assert.ok(core.includes(ref), ref + ' is not cached');
   for (const file of core) assert.ok(fs.existsSync(path.join(root, file)), file + ' is missing');
-  for (const file of ['js/sim.core.js', 'js/sim.match.js']) assert.ok(core.includes(file));
+  for (const file of ['js/zakat/sim.js', 'js/zakat/town.js', 'js/zakat/main.js']) assert.ok(core.includes(file), file);
 });
 
-test('lobby models are valid binary glTF files and cached offline', () => {
+test('lobby models are valid binary glTF files (legacy Breach Point lobby, not in the offline cache)', () => {
   const { HQ_MODELS } = load('js/hq.js', ['HQ_MODELS']);
   assert.ok(HQ_MODELS.length >= 20);
   for (const name of HQ_MODELS) {
@@ -35,7 +35,7 @@ test('lobby models are valid binary glTF files and cached offline', () => {
     assert.equal(data.readUInt32LE(8), data.length, file);
     const json = JSON.parse(data.subarray(20, 20 + data.readUInt32LE(12)).toString());
     assert.ok(json.meshes[0].primitives.every(p => p.attributes.POSITION != null && p.attributes.NORMAL != null), file);
-    assert.ok(core.includes(file), file + ' is not cached');
+    // Лобби Breach Point больше не главный экран: модели остаются в репозитории, но не кэшируются офлайн.
   }
   assert.match(read('assets/fps/hq/License.txt'), /CC0/);
 });
