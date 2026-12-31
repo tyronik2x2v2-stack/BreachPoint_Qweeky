@@ -1,6 +1,6 @@
 name: Release (Android + iOS)
 
-run-name: Закат: 5 на 5 · ${{ github.ref_name }} · #${{ github.run_number }}
+run-name: "Закат 5 на 5 · ${{ github.ref_name }} · #${{ github.run_number }}"
 
 # ------------------------------------------------------------------
 #  Сборка и публикация релиза:
